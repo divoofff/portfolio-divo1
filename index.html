@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">MyPortfolio</div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button id="darkModeToggle">🌙</button>
+      <div class="menu-toggle">&#9776;</div>
+    </nav>
+  </header>
+
+  <section id="home" class="section">
+    <h1>Welcome to My Portfolio</h1>
+    <p>Thank you for visiting!</p>
+  </section>
+
+    <section id="about" class="section">
+  <h2>About Me</h2>
+  <div class="about-content">
+    <img src="img/fto1.jpg" alt="Foto Saya" class="about-photo" />
+  </div>
+
+      <h3>Mauludy Divo Fajrian</h3>
+      <p>Web Developer |  Music Enthusiast</p>
+    <p>Hello! I'm Mauludy Divo Fajrian. I'm a passionate beginner web developer who loves to learn and create things on the web.</p>
+    <p>I enjoy working with HTML, CSS, and JavaScript to build beautiful and functional websites.</p>
+    <p>In my free time, I like to explore new technologies and improve my skills.</p>
+    <p>I'm always looking for new challenges and opportunities to grow as a programmer.</p>
+    <p>And besides being a beginner web developer, I also like music, playing guitar, singing, and all things music I like it</p>
+    <p>I was born in bogor on 14 february 2010, So I'm 15 years old. I live in Bogor, Indonesia, and I am currently studying at SMK WIKRAMA BOGOR.</p>
+    <p>My hobbies are exploring the new experiences, playing guitar, listening to music, and watching movies.</p>
+</section>
+
+<section id="portfolio" class="section">
+  <h2>My Portofolio</h2>
+  <div class="card-container">
+    <div class="card">
+      <h3>Portofolio 1</h3>
+      <p>Skill yang sedang saya pelajari.</p>
+      <a href="project1-detail.html">Lihat Detail</a>
+    </div>
+    <div class="card">
+      <h3>Portofolio 2</h3>
+      <p>Sertifikat yang saya dapatkan di bidang akademik.</p>
+      <a href="project2-detail.html">Lihat Detail</a>
+    </div>
+    <div class="card">
+      <h3>Portofolio 3</h3>
+      <p>Hobi, lukisan, dan foto alam.</p>
+      <a href="project3-detail.html">Lihat Detail</a>
+    </div>
+  </div>
+</section>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+<style>
+  body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+  }
+  #skills-section {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    padding: 60px 20px;
+    background: linear-gradient(to right, #e9ebec);
+  }
+  .skills-container {
+    background: rgb(53, 104, 214);
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+    padding: 30px 30px;
+    max-width: 1000px;
+    width: 100%;
+    animation: fadeIn 1s ease;
+  }
+
+  .skills-container h2 {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 10px;
+    color: black;
+  }
+
+  .skills-container p {
+    text-align: center;
+    color: black;
+    margin-bottom: 30px;
+  }
+
+  .skill {
+    margin-bottom: 25px;
+  }
+
+  .skill-name {
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #333;
+  }
+
+  .skill-bar {
+    background: #ddd;
+    border-radius: 6px;
+    overflow: hidden;
+    height: 16px;
+  }
+
+  .skill-fill {
+    background-color: black;
+    color: white;
+    height: 100%;
+    padding-right: 10px;
+    text-align: right;
+    line-height: 22px;
+    white-space: nowrap;
+    animation: growBar 1.5s ease forwards;
+    width: 0;
+  }
+
+  /* Animasi Grow Bar */
+  @keyframes growBar {
+    from {
+      width: 0%;
+    }
+    to {
+      width: var(--width);
+    }
+  }
+
+  /* Animasi Fade In Kotak */
+  @keyframes fadeIn {
+    from {
+      transform: translateY(20px);
+      opacity: 0;
+    }
+    to {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+</style>
+
+<!-- SKILLS SECTION -->
+<section id="skills-section">
+  <div class="skills-container">
+    <h2>Skills</h2>
+    <p>Skills that I am currently working on and that I have!</p>
+
+    <div class="skill">
+      <div class="skill-name">HTML</div>
+      <div class="skill-bar">
+        <div class="skill-fill" style="--width: 50%;">50%</div>
+      </div>
+    </div>
+
+    <div class="skill">
+      <div class="skill-name">CSS</div>
+      <div class="skill-bar">
+        <div class="skill-fill" style="--width: 50%;">50%</div>
+      </div>
+    </div>
+
+    <div class="skill">
+      <div class="skill-name">JavaScript</div>
+      <div class="skill-bar">
+        <div class="skill-fill" style="--width: 50%;">50%</div>
+      </div>
+    </div>
+
+    <div class="skill">
+      <div class="skill-name">Music</div>
+      <div class="skill-bar">
+        <div class="skill-fill" style="--width: 50%;">50%</div>
+      </div>
+    </div>
+
+    <div class="skill">
+      <div class="skill-name">Photoshoot</div>
+      <div class="skill-bar">
+        <div class="skill-fill" style="--width: 50%;">50%</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <section id="contact" class="section">
+    <h2>Contact</h2>
+    <p>Email: mauludydivofajrian@smkwikrama.sch.id</p>
+    <p>Instagram: @fsjriennhh</p>
+    <p>No: +62 895 3381 24893</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 MyPortfolio. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

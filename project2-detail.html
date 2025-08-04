@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portofolio 2 - Sertifikat</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+
+    .gallery-item {
+      background: white;
+      padding: 1rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      max-height: 200px;
+      object-fit: contain;
+      border-radius: 8px;
+      margin-bottom: 0.5rem;
+      background: #f8f8f8;
+    }
+
+    .gallery-item p {
+      font-size: 0.95rem;
+      color: #333;
+    }
+
+    a.back-button {
+      display: inline-block;
+      margin-top: 2rem;
+      text-decoration: underline;
+      color: #4b6cb7;
+    }
+
+    body.dark .gallery-item {
+      background-color: #2c2c3e;
+      color: #f1f1f1;
+    }
+
+    body.dark .gallery-item p {
+      color: #f1f1f1;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">Portofolio 2 - Sertifikat</div>
+    </nav>
+  </header>
+
+  <section class="section">
+    <h2>Sertifikat yang Saya Dapatkan</h2>
+
+    <div class="gallery">
+      <div class="gallery-item">
+        <img src="img/sertifikat1.jpg" alt="Sertifikat juara 1" />
+        <p>Sertifikat juara 1 SMP kelas VI semester 1</p>
+      </div>
+      <div class="gallery-item">
+        <img src="img/sertifikat2.jpg" alt="Sertifikat juara 1" />
+        <p>Sertifikat juara 1 SMP kelas VI semester 1</p>
+      </div>
+      <div class="gallery-item">
+        <img src="img/sertifikat3.jpg" alt="Sertifikat juara 1" />
+        <p>Sertifikat "as best student for language" Semester 2</p>
+      </div>
+      <div class="gallery-item">
+        <img src="img/sertifikat4.jpg" alt="Sertifikat Bootcamp" />
+        <p>sertifikat terbaik SMP kelas VII peringkat 9 semester 2</p>
+      </div>
+    </div>
+      <div>
+<a href="index.html" style="display: inline-block; margin-top: 1rem; text-decoration: underline; color: #4b6cb7;">← Kembali ke Halaman Utama</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 MyPortfolio</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
